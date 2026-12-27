@@ -1,7 +1,7 @@
 {
   "config": {
     "client_name": "Doha Bank",
-    "report_date": "26 December 2026",
+    "report_date": "27 December 2026",
     "delivery_time_ast": "07:00",
     "sections": {
       "global_indices": true,
@@ -16,7 +16,7 @@
       "market_drivers": true
     }
   },
-  "generated_at": "2026-12-26T05:04:19Z",
+  "generated_at": "2026-12-27T05:04:08Z",
   "generated_display_time": "",
   "global_indices": [
     {
@@ -27,7 +27,7 @@
       "change_1d": "+0.00%",
       "mtd": "+1.10%",
       "ytd": "+8.55%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -39,7 +39,7 @@
       "change_1d": "+0.00%",
       "mtd": "+2.27%",
       "ytd": "+10.14%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -48,10 +48,10 @@
       "name": "Japan Nikkei",
       "ticker": "^N225",
       "px_last": 60245.04,
-      "change_1d": "-0.61%",
+      "change_1d": "+0.00%",
       "mtd": "+0.29%",
       "ytd": "+19.68%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -63,7 +63,7 @@
       "change_1d": "+0.00%",
       "mtd": "+3.67%",
       "ytd": "+7.41%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -75,7 +75,7 @@
       "change_1d": "+0.00%",
       "mtd": "-0.90%",
       "ytd": "-11.44%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -87,7 +87,7 @@
       "change_1d": "+0.00%",
       "mtd": "-3.33%",
       "ytd": "-2.14%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     }
@@ -101,7 +101,7 @@
       "change_1d": "+0.00%",
       "mtd": "+2.36%",
       "ytd": "-2.51%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -113,7 +113,7 @@
       "change_1d": "+0.00%",
       "mtd": "-2.89%",
       "ytd": "-6.30%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -122,10 +122,10 @@
       "name": "Dubai DFM",
       "ticker": "DFMGI.AE",
       "px_last": 6841.36,
-      "change_1d": "-0.32%",
+      "change_1d": "+0.00%",
       "mtd": "+1.29%",
       "ytd": "+13.13%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -134,10 +134,10 @@
       "name": "Abu Dhabi ADX",
       "ticker": "FADGI.FGI",
       "px_last": 10116.2,
-      "change_1d": "+0.05%",
+      "change_1d": "+0.00%",
       "mtd": "-0.14%",
       "ytd": "+1.24%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -149,7 +149,7 @@
       "change_1d": "+0.00%",
       "mtd": "-0.82%",
       "ytd": "-5.22%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -158,10 +158,10 @@
       "name": "Oman",
       "ticker": "MSX30",
       "px_last": 7475.0,
-      "change_1d": "+0.27%",
+      "change_1d": "+0.00%",
       "mtd": "+3.88%",
       "ytd": "+27.41%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "tradingeconomics_direct_page",
       "status": "valid_te_direct_page"
     },
@@ -170,10 +170,10 @@
       "name": "Bahrain",
       "ticker": "BHSEASI",
       "px_last": 1803.0,
-      "change_1d": "+0.28%",
+      "change_1d": "+0.00%",
       "mtd": "-0.22%",
       "ytd": "-12.75%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "tradingeconomics_direct_page",
       "status": "valid_te_direct_page"
     }
@@ -187,7 +187,7 @@
       "change_1d": "+0.00%",
       "mtd": "+1.59%",
       "ytd": "+7.92%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -195,11 +195,11 @@
       "code": "EURUSD",
       "name": "EUR/USD",
       "ticker": "EURUSD=X",
-      "px_last": 1.0716,
-      "change_1d": "+0.04%",
-      "mtd": "-1.61%",
-      "ytd": "-8.78%",
-      "as_of": "2026-12-25",
+      "px_last": 1.0704,
+      "change_1d": "-0.11%",
+      "mtd": "-1.72%",
+      "ytd": "-8.88%",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -207,11 +207,11 @@
       "code": "GBPUSD",
       "name": "GBP/USD",
       "ticker": "GBPUSD=X",
-      "px_last": 1.2792,
-      "change_1d": "-0.05%",
-      "mtd": "-1.92%",
-      "ytd": "-5.01%",
-      "as_of": "2026-12-25",
+      "px_last": 1.2796,
+      "change_1d": "+0.03%",
+      "mtd": "-1.89%",
+      "ytd": "-4.98%",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -219,11 +219,11 @@
       "code": "USDCHF",
       "name": "USD/CHF",
       "ticker": "CHF=X",
-      "px_last": 0.8611,
-      "change_1d": "-0.10%",
-      "mtd": "+2.38%",
-      "ytd": "+12.06%",
-      "as_of": "2026-12-25",
+      "px_last": 0.8625,
+      "change_1d": "+0.16%",
+      "mtd": "+2.54%",
+      "ytd": "+12.25%",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -232,10 +232,10 @@
       "name": "USD/JPY",
       "ticker": "JPY=X",
       "px_last": 161.8,
-      "change_1d": "-0.06%",
+      "change_1d": "+0.00%",
       "mtd": "+1.40%",
       "ytd": "+3.44%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -244,10 +244,10 @@
       "name": "USD/CNY",
       "ticker": "CNY=X",
       "px_last": 6.6713,
-      "change_1d": "+0.03%",
+      "change_1d": "+0.00%",
       "mtd": "+0.44%",
       "ytd": "-4.64%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     }
@@ -261,7 +261,7 @@
       "change_1d": "+0.00%",
       "mtd": "+0.00%",
       "ytd": "+0.00%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -269,11 +269,11 @@
       "code": "EURQAR",
       "name": "EUR/QAR",
       "ticker": "EURQAR=X",
-      "px_last": 3.8959,
-      "change_1d": "-0.04%",
+      "px_last": 3.8957,
+      "change_1d": "-0.01%",
       "mtd": "-1.49%",
       "ytd": "-8.89%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -282,10 +282,10 @@
       "name": "GBP/QAR",
       "ticker": "GBPQAR=X",
       "px_last": 4.6518,
-      "change_1d": "-0.14%",
+      "change_1d": "+0.00%",
       "mtd": "-1.81%",
       "ytd": "-5.11%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -293,11 +293,11 @@
       "code": "CHFQAR",
       "name": "CHF/QAR",
       "ticker": "CHFQAR",
-      "px_last": 4.2272,
-      "change_1d": "+0.10%",
-      "mtd": "-2.32%",
-      "ytd": "-10.76%",
-      "as_of": "2026-12-25",
+      "px_last": 4.2203,
+      "change_1d": "-0.16%",
+      "mtd": "-2.48%",
+      "ytd": "-10.91%",
+      "as_of": "2026-12-26",
       "source": "derived_from_usdqar_and_spot_fx_runtime",
       "status": "valid_runtime_derived_fx"
     },
@@ -306,10 +306,10 @@
       "name": "CNY/QAR",
       "ticker": "CNYQAR",
       "px_last": 0.5456,
-      "change_1d": "-0.03%",
+      "change_1d": "+0.00%",
       "mtd": "-0.44%",
       "ytd": "+4.87%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "derived_from_usdqar_and_spot_fx_runtime",
       "status": "valid_runtime_derived_fx"
     }
@@ -323,7 +323,7 @@
       "change_1d": "+0.00%",
       "mtd": "+2.08%",
       "ytd": "+30.63%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -332,10 +332,10 @@
       "name": "UST 10-Year",
       "ticker": "^TNX",
       "px_last": 5.028,
-      "change_1d": "-0.04%",
+      "change_1d": "+0.00%",
       "mtd": "+1.95%",
       "ytd": "+20.78%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     }
@@ -349,7 +349,7 @@
       "change_1d": "+0.00%",
       "mtd": "+2.88%",
       "ytd": "-4.68%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -361,7 +361,7 @@
       "change_1d": "+0.00%",
       "mtd": "-2.37%",
       "ytd": "+5.74%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -373,7 +373,7 @@
       "change_1d": "+0.00%",
       "mtd": "+3.39%",
       "ytd": "+1.53%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -385,7 +385,7 @@
       "change_1d": "+0.00%",
       "mtd": "-1.96%",
       "ytd": "+0.11%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -397,7 +397,7 @@
       "change_1d": "+0.00%",
       "mtd": "+12.16%",
       "ytd": "-2.30%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -409,7 +409,7 @@
       "change_1d": "+0.00%",
       "mtd": "-7.89%",
       "ytd": "+46.71%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -421,7 +421,7 @@
       "change_1d": "+0.00%",
       "mtd": "-1.98%",
       "ytd": "-1.93%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -433,7 +433,7 @@
       "change_1d": "+0.00%",
       "mtd": "+0.95%",
       "ytd": "-3.37%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -445,7 +445,7 @@
       "change_1d": "+0.00%",
       "mtd": "+12.59%",
       "ytd": "+92.39%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     }
@@ -456,10 +456,10 @@
       "name": "LNG JP/KR",
       "ticker": "LNG JKM",
       "px_last": 20.74,
-      "change_1d": "-0.96%",
+      "change_1d": "+0.00%",
       "mtd": "-23.67%",
       "ytd": "+115.82%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "tradingeconomics_direct_page",
       "status": "valid_te_direct_page"
     },
@@ -471,7 +471,7 @@
       "change_1d": "+0.00%",
       "mtd": "-0.26%",
       "ytd": "+44.98%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -483,7 +483,7 @@
       "change_1d": "+0.00%",
       "mtd": "-1.22%",
       "ytd": "-39.04%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     },
@@ -495,133 +495,133 @@
       "change_1d": "+0.00%",
       "mtd": "-0.36%",
       "ytd": "-17.08%",
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "yahoo_chart_structured",
       "status": "valid_yahoo_structured"
     }
   ],
-  "market_as_of_date": "2026-12-25",
+  "market_as_of_date": "2026-12-26",
   "global_news": [
     {
-      "headline": "Wall Street Closes Higher, Santa Claus Rally Hopes Rise",
-      "summary": "Dow Jones gained 432.69 points (0.86%) to 50,539.15 in a shortened session, fueling optimism for a year-end Santa Claus rally.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "metric": "+0.86%",
-      "metric_label": "Dow Jones Session Gain"
+      "headline": "Fed Minutes to Dominate Holiday Week Amid Inflation Fight",
+      "summary": "Federal Reserve minutes are the key focus this week. Every inflation measure remains above 3%, with the central bank still far from its target rate.",
+      "source": "AP News",
+      "url": "https://apnews.com/article/federal-reserve-inflation-interest-rates-jobs-7e08ac5fc9aae1319b448aaea741e803",
+      "metric": ">3%",
+      "metric_label": "Current US Inflation Rate"
     },
     {
-      "headline": "Treasury Yields Flat as Investors Weigh Inflation",
-      "summary": "30-year Treasury yield edged up less than 1 basis point to 5.436%, while the 2-year yield declined slightly as investors assessed inflation and economic conditions.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-      "metric": "5.436%",
-      "metric_label": "30-Year Treasury Yield"
-    },
-    {
-      "headline": "Wall Street Split on 2027 Trades After Year of Shocks",
-      "summary": "A year of market shocks has left Wall Street divided on positioning for 2027, with investors reassessing strategies amid ongoing volatility.",
-      "source": "US Markets",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
-      "metric": "2027",
-      "metric_label": "Outlook Year"
-    },
-    {
-      "headline": "UAE Airlines Praised for Keeping Gulf Connected Amid Crisis",
-      "summary": "UAE minister Gargash praised Emirates, Etihad, Air Arabia and a fourth carrier for maintaining Gulf connectivity to the world despite ongoing regional challenges.",
+      "headline": "UAE New Laws and Regulations Take Effect January 2027",
+      "summary": "A host of new UAE rules and regulations come into force in January 2027, influencing multiple aspects of daily life and business across the Emirates.",
       "source": "Gulf News",
-      "url": "https://gulfnews.com/uae/government/gargash-praises-uae-airlines-for-keeping-gulf-connected-to-world-despite-regional-crisis-1.500795869",
-      "metric": "4 carriers",
-      "metric_label": "UAE National Airlines Operating"
+      "url": "https://gulfnews.com/living-in-uae/ask-us/uae-january-2027-new-laws-rules-and-important-dates-1.500795956",
+      "metric": "Jan 2027",
+      "metric_label": "UAE Regulatory Effective Date"
     },
     {
-      "headline": "Oil Settles Flat as Iran Escalates Hormuz Ship Attacks",
-      "summary": "Oil prices posted a 5% weekly gain as Iran escalated attacks on ships near the Strait of Hormuz, raising supply disruption fears.",
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-      "metric": "+5% WoW",
-      "metric_label": "Oil Weekly Price Gain"
-    },
-    {
-      "headline": "Iran Continues Oil Exports Despite US Naval Blockade",
-      "summary": "Iranian experts say Iran is still exporting oil, gas and petrochemical products using routes that bypass the US naval blockade, according to Al Jazeera reporting.",
+      "headline": "Israel Strikes Hezbollah Chief of Staff Near Beirut",
+      "summary": "Israel targeted Hezbollah's chief of staff Bilal Abu Issa in a strike near Beirut, citing removal of an immediate threat, risking Lebanon's fragile ceasefire.",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
-      "metric": "Ongoing",
-      "metric_label": "Iran Oil Export Status"
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "metric": "Fragile",
+      "metric_label": "Lebanon Ceasefire Status"
     },
     {
-      "headline": "China Warns of Global Economic Chaos Over US Chip Law",
-      "summary": "China warned the US chip legislation could cause global economic chaos; Trump acknowledged it would likely trigger a large-scale trade war and potentially worse consequences.",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "metric": "Trade War Risk",
-      "metric_label": "US-China Chip Law Tension"
+      "headline": "Middle East LNG Shipping Recovers to 50% of Pre-Crisis Level",
+      "summary": "Global energy supplies are recovering from Middle East crisis disruptions, with LNG shipping through the region now at half its pre-crisis volume.",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
+      "metric": "50%",
+      "metric_label": "LNG Shipping Recovery Rate"
     },
     {
-      "headline": "Hormuz Shipments Set to Pick Up Amid Iran War Coverage",
-      "summary": "Shipping data and trade sources indicate Strait of Hormuz shipments are set to increase even as Iran conflict disrupts regional supply routes.",
+      "headline": "Hormuz Shipments Set to Pick Up Amid Iran Tensions",
+      "summary": "Shipments through the Strait of Hormuz are set to increase, with supply rerouted to other ports, according to trade sources and shipping data.",
       "source": "Reuters",
       "url": "https://www.reuters.com/world/iran/",
-      "metric": "Hormuz",
-      "metric_label": "Key Shipping Strait Status"
+      "metric": "Rising",
+      "metric_label": "Hormuz Shipment Outlook"
+    },
+    {
+      "headline": "US Jobs Market Frozen With 4% Unemployment Rate",
+      "summary": "The US jobs market remains largely static with unemployment at 4% and falling. Economists say most job-seekers now have work, but the thaw timeline is unclear.",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/business/economy/us-jobs-market-frozen-will-thaw-anyones-guess-rcna613316",
+      "metric": "4%",
+      "metric_label": "US Unemployment Rate"
+    },
+    {
+      "headline": "Zelensky Warns of Massive Russian Strikes Ahead of Ceasefire",
+      "summary": "Ukraine's President Zelensky warned of potential massive Russian strikes before the next ceasefire, as one person was killed and 13 injured in a Kyiv attack.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "metric": "13 injured",
+      "metric_label": "Kyiv Strike Casualties"
+    },
+    {
+      "headline": "Finland Accuses Russia of New Airspace Violation",
+      "summary": "Finland's defence minister confirmed a suspected Russian territorial airspace violation days after shooting down a suspected missile, with an investigation launched.",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "metric": "Under Investigat",
+      "metric_label": "Finland Airspace Breach Status"
     }
   ],
   "qatar_news": [
     {
-      "headline": "Qatar Real Estate Trade Hits QR487mn in One Week",
-      "summary": "Qatar's real estate market recorded a weekly trade volume of QR487 million, reflecting continued momentum in the property sector.",
-      "source": "Qatar Tribune",
-      "url": "https://www.qatar-tribune.com/article/271317/business/qatars-real-estate-trade-volume-reaches-qr487-mn-in-one-week",
-      "metric": "QR 487mn",
-      "metric_label": "Weekly Real Estate Trade Volume"
-    },
-    {
-      "headline": "QSE Returns to Positive Territory with Weekly Gain",
-      "summary": "The Qatar Stock Exchange rebounded to positive territory, posting a weekly gain of 56.30 points amid improved market sentiment.",
-      "source": "Qatar Tribune",
-      "url": "https://www.qatar-tribune.com/article/271318/business/qse-returns-to-positive-territory-makes-weekly-gain-of-5630-points",
-      "metric": "+56.30 pts",
-      "metric_label": "QSE Weekly Index Gain"
-    },
-    {
-      "headline": "Qatar Files UN Complaint Over Iran Targeting LNG Carrier",
-      "summary": "Qatar sent two identical letters to the UN and UN Security Council protesting Iran's targeting of Qatari LNG carrier Al Shamal, escalating a diplomatic incident.",
-      "source": "Qatar Tribune",
-      "url": "https://www.qatar-tribune.com/article/271468/latest-news/qatar-sends-two-identical-letters-to-un-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal",
-      "metric": "2 Letters",
-      "metric_label": "UN & UNSC Formal Complaints File"
-    },
-    {
-      "headline": "Qatar Logs QR263bn Cumulative Industrial Investment",
-      "summary": "Qatar recorded QR263 billion in cumulative industrial investment, with 39 new factories entering production, signalling strong industrial sector expansion.",
+      "headline": "Qatar Industrial Investment Hits QR263bn, 39 New Factories",
+      "summary": "Qatar records QR263bn in cumulative industrial investment with 39 new factories entering production, signalling robust manufacturing sector expansion.",
       "source": "The Peninsula Qatar",
       "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-records-qr263bn-in-cumulative-industrial-investment-39-new-factories-enter-production",
-      "metric": "QR 263bn",
+      "metric": "QR263bn",
       "metric_label": "Cumulative Industrial Investment"
     },
     {
-      "headline": "Mastercard Honours QNB Group for Payments and Fraud Prevention",
-      "summary": "QNB Group received a Mastercard award recognising its achievements in payments growth and fraud prevention excellence.",
+      "headline": "Qatar Payments Market to Exceed QR50bn by 2031",
+      "summary": "Qatar's payments market is projected to surpass QR50bn by 2031, reflecting strong digital financial infrastructure growth and consumer adoption.",
+      "source": "The Peninsula Qatar",
+      "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatars-payments-market-to-reach-over-qr50bn-by-2031",
+      "metric": "QR50bn+",
+      "metric_label": "Payments Market Forecast (2031)"
+    },
+    {
+      "headline": "QNB: Global Economy Resilient in 2026 Despite Energy Shock",
+      "summary": "QNB analysis finds the global economy demonstrating resilience in 2026 despite energy sector shocks affecting growth and market stability.",
+      "source": "The Peninsula Qatar",
+      "url": "https://thepeninsulaqatar.com/article/26/12/2026/global-economy-resilient-in-2026-despite-energy-shock-qnb",
+      "metric": "Resilient",
+      "metric_label": "QNB Global Economy Outlook 2026"
+    },
+    {
+      "headline": "Qatar Real Estate Weekly Trade Volume Reaches QR487mn",
+      "summary": "Qatar's real estate market recorded a weekly trade volume of QR487mn, indicating continued investor activity and sector momentum.",
       "source": "Qatar Tribune",
-      "url": "https://www.qatar-tribune.com/article/271180/business/mastercard-honours-qnb-group-for-payments-growth-and-fraud-prevention",
-      "metric": "Award",
-      "metric_label": "Mastercard Recognition"
+      "url": "https://www.qatar-tribune.com/article/271317/business/qatars-real-estate-trade-volume-reaches-qr487-mn-in-one-week",
+      "metric": "QR487mn",
+      "metric_label": "Weekly Real Estate Trade Volume"
     },
     {
       "headline": "Gold Price in Qatar Drops 0.70%",
-      "summary": "Gold prices in the Qatari market declined by 0.70%, reflecting broader global price movements in the precious metals segment.",
+      "summary": "Gold prices in the Qatari market declined by 0.70%, tracking broader global commodity price movements.",
       "source": "The Peninsula Qatar",
       "url": "https://thepeninsulaqatar.com/article/25/12/2026/gold-price-in-qatari-market-drops-by-070",
       "metric": "-0.70%",
-      "metric_label": "Qatar Gold Price Daily Change"
+      "metric_label": "Qatar Gold Price Change"
+    },
+    {
+      "headline": "Ezdan First Qatari Firm to Earn EDGE Green Certification",
+      "summary": "Ezdan Holding becomes the first Qatari company to receive the global EDGE green building certification, marking a sustainability milestone.",
+      "source": "Qatar Tribune",
+      "url": "https://www.qatar-tribune.com/article/271510/business/ezdan-holding-becomes-first-qatari-company-to-earn-global-edge-green-building-certification",
+      "metric": "1st in Qatar",
+      "metric_label": "EDGE Green Building Certificatio"
     }
   ],
   "kpis": [
     {
       "value": "20.74",
       "label": "LNG JP/KR",
-      "sublabel": "-0.96% today \u00b7 USD/MMBtu"
+      "sublabel": "+0.00% today \u00b7 USD/MMBtu"
     },
     {
       "value": "3,646.70",
@@ -641,40 +641,40 @@
   ],
   "market_drivers": [
     {
-      "source": "The National",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
-      "headline": "Brent at $88.22 after 5% weekly surge; $90-92 is next resistance band",
-      "summary": "Iran's escalating Hormuz interdiction has repriced Brent +5% in a week. At $88.22, the market is testing the lower bound of the $90-92 technical resistance zone. A sustained close above $90 would force duration-long GCC sovereign portfolios to reassess inflation hedging; failure ",
-      "metric": "$88.22",
-      "metric_label": "Brent spot"
-    },
-    {
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-      "headline": "UST 10Y at 5.028%; 30Y at 5.436% \u2014 curve steepening pressures EM duration",
-      "summary": "With UST 10Y at 5.028% (+20.78% YTD) and 30Y at 5.436%, the long end is breaking structurally higher. MTD 5Y yield up 2.08% signals reflationary positioning. GCC treasury desks running long fixed-income duration face mark-to-market erosion; watch the 5.10% level on the 10Y as the",
+      "source": "AP News",
+      "url": "https://apnews.com/article/federal-reserve-inflation-interest-rates-jobs-7e08ac5fc9aae1319b448aaea741e803",
+      "headline": "UST10Y breaches 5.03%; inflation above 3% keeps Fed on hold",
+      "summary": "With every inflation measure above 3% and unemployment anchored at 4%, Fed minutes this week risk cementing a higher-for-longer bias. UST10Y at 5.028% \u2014 up 20.78% YTD \u2014 is the pivotal level; sustained hold above 5.0% pressures EM duration, rate-sensitive equities and GCC peg-link",
       "metric": "5.028%",
-      "metric_label": "UST 10Y yield"
+      "metric_label": "UST 10Y Yield"
     },
     {
-      "source": "Qatar Tribune",
-      "url": "https://www.qatar-tribune.com/article/271468/latest-news/qatar-sends-two-identical-letters-to-un-unsc-over-irans-targeting-of-qatari-lng-carrier-al-shamal",
-      "headline": "LNG JP/KR at $20.74, -23.67% MTD; Hormuz disruption risk caps downside floor",
-      "summary": "Despite a sharp -23.67% MTD correction, Iran's direct targeting of Qatari LNG carrier Al Shamal introduces a geopolitical floor. Spot LNG at $20.74 is +115.82% YTD; a sustained Hormuz shipping disruption could reverse the MTD slide and re-test $24-25. Portfolio managers with Asia",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "headline": "Brent $88.22 geopolitical floor tested; Hormuz optionality bid rising",
+      "summary": "Israeli strike on Hezbollah chief of staff near Beirut raises ceasefire breakdown risk, re-activating a geopolitical risk premium on Brent. With LNG JP/KR -23.67% MTD but Brent nearly flat MTD at -0.26%, an escalation scenario toward the Hormuz corridor could spike Brent toward $",
+      "metric": "$88.22",
+      "metric_label": "Brent Spot"
+    },
+    {
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
+      "headline": "LNG JP/KR -23.67% MTD; 50% route recovery signals near-term cap at $22-24",
+      "summary": "With LNG shipping through the Middle East recovering to only 50% of pre-crisis volume, spot LNG at $20.74 faces asymmetric risks: upside capped near $22-24 as rerouted supply re-enters, downside limited by residual route constraint. YTD +115.82% gain creates reversion pressure; w",
       "metric": "$20.74",
-      "metric_label": "LNG JP/KR spot"
+      "metric_label": "LNG JP/KR Spot"
     },
     {
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "headline": "USD/JPY at 161.8 and USD/CHF at 0.8611 signal divergent safe-haven demand amid chip-war risk",
-      "summary": "US chip legislation escalation is bifurcating safe-haven flows: CHF has strengthened (USD/CHF -0.10% daily, +2.38% MTD implies dollar demand dominant), while JPY remains under pressure at 161.8 (+3.44% YTD depreciation). A trade-war acceleration scenario would pressure tech-heavy",
-      "metric": "161.8",
-      "metric_label": "USD/JPY"
+      "source": "The Peninsula Qatar",
+      "url": "https://thepeninsulaqatar.com/article/25/12/2026/qatar-records-qr263bn-in-cumulative-industrial-investment-39-new-factories-enter-production",
+      "headline": "QE Index -2.51% YTD despite QR263bn capex; industrial re-rating catalyst building",
+      "summary": "Qatar's QR263bn cumulative industrial investment and 39 new factory additions represent a structural earnings base not yet reflected in the QE Index, which remains -2.51% YTD vs Dubai DFM +13.13%. The valuation gap versus GCC peers is a mean-reversion setup; a monthly close above",
+      "metric": "10,492.84",
+      "metric_label": "Qatar QE Index"
     }
   ],
   "validation_issues": [
-    "Using latest available Supabase market date 2026-12-25, not today 2026-12-26",
+    "Using latest available Supabase market date 2026-12-26, not today 2026-12-27",
     "Kuwait Boursa missing or invalid"
   ],
   "validation_issue_count": 2,
